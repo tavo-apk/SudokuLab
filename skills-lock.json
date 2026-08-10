@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "token-optimizer": {
+      "source": "alexgreensh/token-optimizer",
+      "sourceType": "github",
+      "skillPath": "skills/token-optimizer/SKILL.md",
+      "computedHash": "b7e625d4fc2d9e1fcf42e695396e5c7ac5fc8f83bb5d6cba63aa863987878ae5"
+    }
+  }
+}

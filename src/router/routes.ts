@@ -7,16 +7,16 @@ import type { RouteRecordRaw } from 'vue-router'
 export const routes: RouteRecordRaw[] = [
   {
     path: '/',
-    name: 'home',
-    component: () => import('@features/home/views/HomeView.vue'),
+    name: 'sudoku',
+    component: () => import('@features/sudoku/views/SudokuView.vue'),
     meta: {
-      title: 'Inicio',
+      title: 'Jugar Sudoku',
     },
   },
   {
     path: '/:pathMatch(.*)*',
     name: 'not-found',
-    component: () => import('@features/home/views/NotFoundView.vue'),
+    component: () => import('@features/errors/views/NotFoundView.vue'),
     meta: {
       title: 'Página no encontrada',
     },

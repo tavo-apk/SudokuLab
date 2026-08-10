@@ -60,7 +60,8 @@ src/
 │   ├── domain/       # Entidades e interfaces
 │   └── application/  # Tipos y casos de uso compartidos
 ├── features/         # Módulos funcionales autocontenidos
-│   └── home/         # Feature de ejemplo (vistas, componentes)
+│   ├── sudoku/       # Juego: tablero, panel de controles, composables
+│   └── errors/       # Vistas de error (404)
 ├── shared/           # Código reutilizable entre features
 │   ├── components/   # Componentes UI compartidos
 │   ├── types/        # Tipos compartidos
